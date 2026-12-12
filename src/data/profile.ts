@@ -129,14 +129,6 @@ export const featuredProjects: {
   collab?: boolean // true = proyecto en el que colaboraste
 }[] = [
   {
-    title: 'Next Sell — Punto de venta',
-    description:
-      'Sistema de punto de venta para registrar productos, ventas y reportes, desplegado en Vercel.',
-    tech: ['Next.js', 'TypeScript'],
-    repo: 'https://github.com/MarioCanul/next-sell',
-    demo: 'https://next-sells.vercel.app',
-  },
-  {
     title: 'Vendy',
     description:
       'Punto de venta SaaS para negocios en México que funciona sin internet, con una base de datos aislada por cliente y facturación electrónica (CFDI).',
@@ -149,6 +141,26 @@ export const featuredProjects: {
       'App móvil de delivery con roles de cliente, repartidor y restaurante: pagos con Stripe y seguimiento de pedidos en tiempo real.',
     tech: ['React Native', 'Expo', 'React Query', 'Stripe'],
     collab: true,
+  },
+  {
+    title: 'D&D con IA',
+    description:
+      'Partidas de Dungeons & Dragons narradas por una IA como dungeon master, con sesiones multijugador y entrada y salida por voz.',
+    tech: ['Next.js', 'TypeScript', 'Prisma', 'PostgreSQL', 'AI SDK'],
+  },
+  {
+    title: 'Ghibli App',
+    description: 'Catálogo de películas de Studio Ghibli con búsqueda y sinopsis, consumiendo una API pública.',
+    tech: ['React', 'Material UI', 'Axios'],
+    repo: 'https://github.com/MarioCanul/Ghibli-App',
+    demo: 'https://mariocanul.github.io/Ghibli-App/',
+  },
+  {
+    title: 'Módulo de inglés',
+    description:
+      'Plataforma escolar de inglés con roles de administrador, maestros y alumnos; frontend en React y API en Node.',
+    tech: ['React', 'Node.js', 'Express', 'MySQL'],
+    repo: 'https://github.com/MarioCanul/Modulo',
   },
   {
     title: 'Automated Reels',
@@ -178,4 +190,14 @@ export const featuredProjects: {
 ]
 
 // Repos de GitHub que NO quieres mostrar en la sección automática
-export const hiddenRepos = ['MarioCanul', 'allritmoTest', 'portafolio']
+export const hiddenRepos = [
+  'MarioCanul',
+  'allritmoTest',
+  'portafolio',
+  'my_profile',
+  'gatsbyExample',
+  'mis-Customs-Hooks',
+  'FishDream',
+  'Fundamentos-Node',
+  'Crud',
+]
