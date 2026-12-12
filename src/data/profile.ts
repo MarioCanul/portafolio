@@ -21,7 +21,7 @@ export const profile = {
   // Deja vacío ('') lo que no quieras mostrar
   email: '',
   linkedin: '',
-  cvUrl: '', // por ejemplo: '/cv.pdf' (pon el archivo en la carpeta public/)
+  cvUrl: '', // por ejemplo: 'cv.pdf' (sin barra inicial; pon el archivo en la carpeta public/)
   github: `https://github.com/${GITHUB_USER}`,
   avatar: `https://github.com/${GITHUB_USER}.png`,
 }

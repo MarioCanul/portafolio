@@ -34,7 +34,8 @@ function timeAgo(iso: string) {
   const days = Math.floor((Date.now() - new Date(iso).getTime()) / 86_400_000)
   if (days < 1) return 'hoy'
   if (days < 30) return `hace ${days} d`
-  if (days < 365) return `hace ${Math.floor(days / 30)} meses`
+  const m = Math.floor(days / 30)
+  if (days < 365) return `hace ${m} mes${m > 1 ? 'es' : ''}`
   const y = Math.floor(days / 365)
   return `hace ${y} año${y > 1 ? 's' : ''}`
 }
