@@ -9,7 +9,7 @@ export const GITHUB_USER = 'MarioCanul'
 export const profile = {
   name: 'Mario Canul',
   role: 'Desarrollador Web Full Stack',
-  location: 'México',
+  location: 'Tizimín, Yucatán, México',
   // Frase corta que aparece debajo de tu nombre
   tagline:
     'Construyo aplicaciones web modernas, rápidas y fáciles de usar: del diseño de la interfaz hasta la API y la base de datos.',
@@ -56,6 +56,7 @@ export const skills: { group: string; items: { name: string; icon?: string }[] }
       { name: 'PHP', icon: 'php/php-original' },
       { name: 'Laravel', icon: 'laravel/laravel-original' },
       { name: 'Python', icon: 'python/python-original' },
+      { name: 'Java', icon: 'java/java-original' },
       { name: 'JWT' },
     ],
   },
@@ -80,31 +81,37 @@ export const skills: { group: string; items: { name: string; icon?: string }[] }
 ]
 
 // Experiencia laboral (la más reciente primero).
-// ⚠️ Reemplaza estos ejemplos con tus trabajos reales.
 export const experience = [
   {
-    role: 'Desarrollador Web Full Stack',
-    company: 'Tu empresa actual',
-    period: '2023 — Actualidad',
+    role: 'Desarrollador Front End',
+    company: 'Revenatium · Cancún',
+    period: 'Sep 2021 — 2025',
     description:
-      'Desarrollo de aplicaciones web con Next.js y TypeScript, incluyendo un sistema de punto de venta.',
-    tech: ['Next.js', 'TypeScript', 'Node.js'],
+      'Desarrollo de funcionalidades para un booking engine (motor de reservas) y herramientas de administración hotelera.',
+    tech: [] as string[],
   },
   {
-    role: 'Desarrollador Frontend',
-    company: 'Empresa anterior',
-    period: '2021 — 2023',
+    role: 'Desarrollador de Software',
+    company: 'INE · CDMX',
+    period: 'Feb 2021 — Jun 2021',
+    description: 'Creación y soporte de software para un proyecto electoral.',
+    tech: ['Java', 'JSP', 'Servlets', 'Hibernate'],
+  },
+  {
+    role: 'Maquetación web (freelance)',
+    company: 'Royal Resort · Tizimín',
+    period: 'Feb 2021 — Abr 2021',
     description:
-      'Creación de interfaces con React y Redux, autenticación con Firebase y consumo de APIs REST.',
-    tech: ['React', 'Redux', 'Firebase'],
+      'Maquetación de interfaces para restaurantes, control de versiones en Bitbucket y soporte después de la entrega.',
+    tech: ['HTML', 'CSS', 'JavaScript', 'Bitbucket'],
   },
   {
     role: 'Desarrollador Web',
-    company: 'Freelance',
-    period: '2020 — 2021',
+    company: 'intOr · Mérida',
+    period: 'Feb 2020 — Feb 2021',
     description:
-      'Sistemas a medida con PHP, Laravel y MySQL, y landing pages para restaurantes y renta de autos.',
-    tech: ['PHP', 'Laravel', 'MySQL'],
+      'Frontend con JavaScript, PHP y React; backend con Node.js, Express y Laravel.',
+    tech: ['React', 'Node.js', 'Express', 'PHP', 'Laravel'],
   },
 ]
 
