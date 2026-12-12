@@ -125,7 +125,7 @@ export const featuredProjects: {
   tech: string[]
   repo?: string
   demo?: string
-  image?: string
+  images?: string[] // hasta 3 capturas en public/projects/<slug>/ (ruta sin "/" inicial)
   collab?: boolean // true = proyecto en el que colaboraste
 }[] = [
   {
@@ -134,6 +134,7 @@ export const featuredProjects: {
       'Punto de venta SaaS para negocios en México que funciona sin internet, con una base de datos aislada por cliente y facturación electrónica (CFDI).',
     tech: ['Next.js', 'TypeScript', 'FastAPI', 'PostgreSQL'],
     collab: true,
+    images: ['projects/vendy/1.webp', 'projects/vendy/2.webp', 'projects/vendy/3.webp'],
   },
   {
     title: 'DELIGO — App de delivery',
@@ -141,12 +142,14 @@ export const featuredProjects: {
       'App móvil de delivery con roles de cliente, repartidor y restaurante: pagos con Stripe y seguimiento de pedidos en tiempo real.',
     tech: ['React Native', 'Expo', 'React Query', 'Stripe'],
     collab: true,
+    images: ['projects/deligo/1.webp', 'projects/deligo/2.webp', 'projects/deligo/3.webp'],
   },
   {
     title: 'D&D con IA',
     description:
       'Partidas de Dungeons & Dragons narradas por una IA como dungeon master, con sesiones multijugador y entrada y salida por voz.',
     tech: ['Next.js', 'TypeScript', 'Prisma', 'PostgreSQL', 'AI SDK'],
+    images: ['projects/dnd/1.webp', 'projects/dnd/2.webp'],
   },
   {
     title: 'Ghibli App',
@@ -154,6 +157,7 @@ export const featuredProjects: {
     tech: ['React', 'Material UI', 'Axios'],
     repo: 'https://github.com/MarioCanul/Ghibli-App',
     demo: 'https://mariocanul.github.io/Ghibli-App/',
+    images: ['projects/ghibli/1.webp', 'projects/ghibli/2.webp', 'projects/ghibli/3.webp'],
   },
   {
     title: 'Módulo de inglés',
@@ -161,6 +165,7 @@ export const featuredProjects: {
       'Plataforma escolar de inglés con roles de administrador, maestros y alumnos; frontend en React y API en Node.',
     tech: ['React', 'Node.js', 'Express', 'MySQL'],
     repo: 'https://github.com/MarioCanul/Modulo',
+    images: ['projects/modulo/1.webp', 'projects/modulo/2.webp', 'projects/modulo/3.webp'],
   },
   {
     title: 'Automated Reels',
@@ -174,18 +179,21 @@ export const featuredProjects: {
       'Agenda de citas en calendario con CRUD de notas, React + Redux y backend en Node con JWT.',
     tech: ['React', 'Redux', 'Node.js', 'JWT'],
     repo: 'https://github.com/MarioCanul/CalendarApp',
+    images: ['projects/calendar/1.webp', 'projects/calendar/2.webp', 'projects/calendar/3.webp'],
   },
   {
     title: 'Journal App',
     description: 'Aplicación de notas con subida de imágenes, Redux y Firebase.',
     tech: ['React', 'Redux', 'Firebase'],
     repo: 'https://github.com/MarioCanul/journalApp',
+    images: ['projects/journal/1.webp', 'projects/journal/2.webp'],
   },
   {
     title: 'Phone Services',
     description: 'Sistema de pago de servicios telefónicos.',
     tech: ['PHP', 'MySQL'],
     repo: 'https://github.com/MarioCanul/PhoneServicies',
+    images: ['projects/phone-services/1.webp', 'projects/phone-services/3.webp', 'projects/phone-services/2.webp'],
   },
 ]
 

@@ -1,4 +1,4 @@
-import { useMemo, useState } from 'react'
+import { useEffect, useMemo, useState } from 'react'
 import {
   GITHUB_USER,
   experience,
@@ -196,38 +196,94 @@ function Experience() {
   )
 }
 
+const reduceMotion =
+  typeof matchMedia !== 'undefined' && matchMedia('(prefers-reduced-motion: reduce)').matches
+
+/** Capturas del proyecto: avanzan solas mientras el mouse está sobre la tarjeta; en touch, con los puntos. */
+function Gallery({ images, title, playing }: { images: string[]; title: string; playing: boolean }) {
+  const [i, setI] = useState(0)
+
+  useEffect(() => {
+    if (!playing || images.length < 2 || reduceMotion) return
+    const t = setInterval(() => setI((n) => (n + 1) % images.length), 1800)
+    return () => {
+      clearInterval(t)
+      setI(0) // al salir de la tarjeta vuelve a la primera captura
+    }
+  }, [playing, images.length])
+
+  return (
+    <div className="gallery">
+      {images.map((src, n) => (
+        <img
+          key={src}
+          src={src}
+          alt={`${title}: captura ${n + 1}`}
+          className={n === i ? 'on' : undefined}
+          loading={n ? 'lazy' : undefined}
+        />
+      ))}
+      {images.length > 1 && (
+        <div className="dots">
+          {images.map((src, n) => (
+            <button
+              key={src}
+              aria-label={`Ver captura ${n + 1}`}
+              aria-current={n === i}
+              className={n === i ? 'on' : undefined}
+              onClick={() => setI(n)}
+            />
+          ))}
+        </div>
+      )}
+    </div>
+  )
+}
+
 function Featured() {
   return (
     <div className="projects">
       {featuredProjects.map((p) => (
-        <article key={p.title} className="card project reveal">
-          {p.image && <img className="project-img" src={p.image} alt={p.title} />}
-          <div className="project-head">
-            <span className="folder">{p.collab ? '🤝' : '📁'}</span>
-            <div className="links">
-              {p.repo && (
-                <a href={p.repo} target="_blank" rel="noreferrer" aria-label="Código">
-                  Código ↗
-                </a>
-              )}
-              {p.demo && (
-                <a href={p.demo} target="_blank" rel="noreferrer" aria-label="Demo">
-                  Demo ↗
-                </a>
-              )}
-            </div>
-          </div>
-          <h3>{p.title}</h3>
-          {p.collab && <span className="badge">Colaboración</span>}
-          <p>{p.description}</p>
-          <ul className="tags">
-            {p.tech.map((t) => (
-              <li key={t}>{t}</li>
-            ))}
-          </ul>
-        </article>
+        <ProjectCard key={p.title} p={p} />
       ))}
     </div>
+  )
+}
+
+function ProjectCard({ p }: { p: (typeof featuredProjects)[number] }) {
+  const [hover, setHover] = useState(false)
+  return (
+    <article
+      className="card project reveal"
+      // solo mouse: en touch el pointerenter también se dispara al tocar
+      onPointerEnter={(e) => e.pointerType === 'mouse' && setHover(true)}
+      onPointerLeave={() => setHover(false)}
+    >
+      {p.images?.length ? <Gallery images={p.images} title={p.title} playing={hover} /> : null}
+      <div className="project-head">
+        <span className="folder">{p.collab ? '🤝' : '📁'}</span>
+        <div className="links">
+          {p.repo && (
+            <a href={p.repo} target="_blank" rel="noreferrer" aria-label="Código">
+              Código ↗
+            </a>
+          )}
+          {p.demo && (
+            <a href={p.demo} target="_blank" rel="noreferrer" aria-label="Demo">
+              Demo ↗
+            </a>
+          )}
+        </div>
+      </div>
+      <h3>{p.title}</h3>
+      {p.collab && <span className="badge">Colaboración</span>}
+      <p>{p.description}</p>
+      <ul className="tags">
+        {p.tech.map((t) => (
+          <li key={t}>{t}</li>
+        ))}
+      </ul>
+    </article>
   )
 }
 
