@@ -46,6 +46,8 @@ export const skills: { group: string; items: { name: string; icon?: string; ligh
       { name: 'HTML5', icon: 'html5/html5-original' },
       { name: 'CSS3', icon: 'css3/css3-original' },
       { name: 'Gatsby', icon: 'gatsby/gatsby-original' },
+      { name: 'Astro', icon: 'astro/astro-original' },
+      { name: 'Hugo', icon: 'hugo/hugo-original' },
     ],
   },
   {
@@ -87,8 +89,8 @@ export const experience = [
     company: 'Revenatium · Cancún',
     period: 'Sep 2021 — Actualidad',
     description:
-      'Desarrollo de funcionalidades para un booking engine (motor de reservas) y herramientas de administración hotelera.',
-    tech: [] as string[],
+      'Desarrollo de funcionalidades para un booking engine (motor de reservas) y herramientas de administración hotelera. Lo más reciente: sitios con Astro.',
+    tech: ['React', 'TypeScript', 'Next.js', 'Hugo', 'Astro'],
   },
   {
     role: 'Desarrollador de Software',
@@ -136,8 +138,16 @@ export const featuredProjects: {
   },
   {
     title: 'Vendy',
-    description: 'Proyecto colaborativo de ventas. Describe aquí tu aporte.',
-    tech: ['TypeScript'],
+    description:
+      'Punto de venta SaaS para negocios en México que funciona sin internet, con una base de datos aislada por cliente y facturación electrónica (CFDI).',
+    tech: ['Next.js', 'TypeScript', 'FastAPI', 'PostgreSQL'],
+    collab: true,
+  },
+  {
+    title: 'DELIGO — App de delivery',
+    description:
+      'App móvil de delivery con roles de cliente, repartidor y restaurante: pagos con Stripe y seguimiento de pedidos en tiempo real.',
+    tech: ['React Native', 'Expo', 'React Query', 'Stripe'],
     collab: true,
   },
   {
