@@ -56,10 +56,10 @@ button { font: inherit; cursor: pointer; }
 .nav nav { display: flex; gap: 2rem; }
 .nav nav a { color: var(--muted); font-size: 0.95rem; transition: color 0.2s; }
 .nav nav a:hover { color: var(--text); }
-.menu-btn { display: none; background: none; border: 0; width: 28px; height: 20px; position: relative; }
-.menu-btn span { position: absolute; left: 0; right: 0; height: 2px; background: var(--text); border-radius: 2px; }
-.menu-btn span:first-child { top: 4px; }
-.menu-btn span:last-child { bottom: 4px; }
+.menu-btn { display: none; background: none; border: 0; width: 32px; height: 32px; position: relative; }
+.menu-btn span { position: absolute; left: 2px; right: 2px; height: 2px; background: var(--text); border-radius: 2px; }
+.menu-btn span:first-child { top: 10px; }
+.menu-btn span:last-child { bottom: 10px; }
 
 /* ---------- Layout ---------- */
 main { max-width: 1150px; margin: 0 auto; padding: 0 clamp(1.25rem, 5vw, 2.5rem); }
@@ -117,7 +117,7 @@ section { padding: 6rem 0 2rem; scroll-margin-top: 60px; }
   position: absolute; bottom: -10px; left: -40px;
   background: rgba(17, 17, 28, 0.85); backdrop-filter: blur(10px);
   border: 1px solid var(--border); border-radius: 14px; padding: 1rem 1.25rem;
-  font-family: 'JetBrains Mono', monospace; font-size: 0.85rem;
+  font-family: 'JetBrains Mono', monospace; font-size: 0.85rem; text-align: left;
   animation: float 6s ease-in-out infinite reverse;
 }
 .code-card .k { color: #c792ea; }
@@ -140,6 +140,8 @@ section { padding: 6rem 0 2rem; scroll-margin-top: 60px; }
 }
 .chip:hover { transform: translateY(-2px); border-color: var(--accent); }
 .chip img { width: 18px; height: 18px; }
+/* iconos negros u oscuros de devicon: se pintan blancos para que se vean en el fondo oscuro */
+.chip img.light { filter: brightness(0) invert(1); }
 
 /* ---------- Timeline ---------- */
 .timeline { position: relative; padding-left: 2rem; display: grid; gap: 1.5rem; }
@@ -162,7 +164,7 @@ section { padding: 6rem 0 2rem; scroll-margin-top: 60px; }
 .project-head { display: flex; justify-content: space-between; align-items: center; margin-bottom: 1rem; }
 .folder { font-size: 1.8rem; }
 .links { display: flex; gap: 1rem; font-size: 0.85rem; }
-.links a { color: var(--muted); }
+.links a { color: var(--muted); display: inline-block; padding: 0.35rem 0; }
 .links a:hover { color: var(--accent-2); }
 .project h3 { font-size: 1.2rem; }
 .project p { color: var(--muted); margin-top: 0.5rem; flex: 1; }

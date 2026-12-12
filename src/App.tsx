@@ -150,7 +150,14 @@ function Skills() {
             <ul>
               {g.items.map((s) => (
                 <li key={s.name} className="chip">
-                  {s.icon && <img src={`${DEVICON}/${s.icon}.svg`} alt="" loading="lazy" />}
+                  {s.icon && (
+                    <img
+                      src={`${DEVICON}/${s.icon}.svg`}
+                      className={s.light ? 'light' : undefined}
+                      alt=""
+                      loading="lazy"
+                    />
+                  )}
                   {s.name}
                 </li>
               ))}

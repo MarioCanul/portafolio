@@ -34,7 +34,7 @@ export const stats = [
 ]
 
 // Tecnologías agrupadas. `icon` es el nombre en https://devicon.dev
-export const skills: { group: string; items: { name: string; icon?: string }[] }[] = [
+export const skills: { group: string; items: { name: string; icon?: string; light?: boolean }[] }[] = [
   {
     group: 'Frontend',
     items: [
@@ -52,7 +52,7 @@ export const skills: { group: string; items: { name: string; icon?: string }[] }
     group: 'Backend',
     items: [
       { name: 'Node.js', icon: 'nodejs/nodejs-original' },
-      { name: 'Express', icon: 'express/express-original' },
+      { name: 'Express', icon: 'express/express-original', light: true },
       { name: 'PHP', icon: 'php/php-original' },
       { name: 'Laravel', icon: 'laravel/laravel-original' },
       { name: 'Python', icon: 'python/python-original' },
@@ -64,9 +64,9 @@ export const skills: { group: string; items: { name: string; icon?: string }[] }
     group: 'Bases de datos y nube',
     items: [
       { name: 'MongoDB', icon: 'mongodb/mongodb-original' },
-      { name: 'MySQL', icon: 'mysql/mysql-original' },
+      { name: 'MySQL', icon: 'mysql/mysql-original', light: true },
       { name: 'Firebase', icon: 'firebase/firebase-original' },
-      { name: 'Vercel', icon: 'vercel/vercel-original' },
+      { name: 'Vercel', icon: 'vercel/vercel-original', light: true },
       { name: 'Cloudinary' },
     ],
   },
@@ -74,7 +74,7 @@ export const skills: { group: string; items: { name: string; icon?: string }[] }
     group: 'Herramientas',
     items: [
       { name: 'Git', icon: 'git/git-original' },
-      { name: 'GitHub', icon: 'github/github-original' },
+      { name: 'GitHub', icon: 'github/github-original', light: true },
       { name: 'VS Code', icon: 'vscode/vscode-original' },
     ],
   },
@@ -85,7 +85,7 @@ export const experience = [
   {
     role: 'Desarrollador Front End',
     company: 'Revenatium · Cancún',
-    period: 'Sep 2021 — 2025',
+    period: 'Sep 2021 — Actualidad',
     description:
       'Desarrollo de funcionalidades para un booking engine (motor de reservas) y herramientas de administración hotelera.',
     tech: [] as string[],
