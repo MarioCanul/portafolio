@@ -1,0 +1,164 @@
+// ============================================================
+//  ✏️  EDITA ESTE ARCHIVO PARA ACTUALIZAR TU PORTAFOLIO
+//  Todo el contenido del sitio sale de aquí.
+//  Los repositorios públicos de GitHub se cargan solos.
+// ============================================================
+
+export const GITHUB_USER = 'MarioCanul'
+
+export const profile = {
+  name: 'Mario Canul',
+  role: 'Desarrollador Web Full Stack',
+  location: 'México',
+  // Frase corta que aparece debajo de tu nombre
+  tagline:
+    'Construyo aplicaciones web modernas, rápidas y fáciles de usar: del diseño de la interfaz hasta la API y la base de datos.',
+  // Párrafos de la sección "Sobre mí"
+  about: [
+    'Soy desarrollador web con experiencia creando aplicaciones de principio a fin: interfaces con React y Next.js, APIs con Node.js y Express, y sistemas con PHP, Laravel y MySQL.',
+    'Me gusta transformar ideas en productos que funcionan: puntos de venta, sistemas de pagos, calendarios, catálogos y automatizaciones. Disfruto aprender tecnologías nuevas y colaborar en equipo.',
+  ],
+  // Deja vacío ('') lo que no quieras mostrar
+  email: '',
+  linkedin: '',
+  cvUrl: '', // por ejemplo: '/cv.pdf' (pon el archivo en la carpeta public/)
+  github: `https://github.com/${GITHUB_USER}`,
+  avatar: `https://github.com/${GITHUB_USER}.png`,
+}
+
+// Números que aparecen en el encabezado
+export const stats = [
+  { value: '6+', label: 'años programando' },
+  { value: '25+', label: 'proyectos' },
+  { value: '15+', label: 'tecnologías' },
+]
+
+// Tecnologías agrupadas. `icon` es el nombre en https://devicon.dev
+export const skills: { group: string; items: { name: string; icon?: string }[] }[] = [
+  {
+    group: 'Frontend',
+    items: [
+      { name: 'React', icon: 'react/react-original' },
+      { name: 'Next.js', icon: 'nextjs/nextjs-original' },
+      { name: 'TypeScript', icon: 'typescript/typescript-original' },
+      { name: 'JavaScript', icon: 'javascript/javascript-original' },
+      { name: 'Redux', icon: 'redux/redux-original' },
+      { name: 'HTML5', icon: 'html5/html5-original' },
+      { name: 'CSS3', icon: 'css3/css3-original' },
+      { name: 'Gatsby', icon: 'gatsby/gatsby-original' },
+    ],
+  },
+  {
+    group: 'Backend',
+    items: [
+      { name: 'Node.js', icon: 'nodejs/nodejs-original' },
+      { name: 'Express', icon: 'express/express-original' },
+      { name: 'PHP', icon: 'php/php-original' },
+      { name: 'Laravel', icon: 'laravel/laravel-original' },
+      { name: 'Python', icon: 'python/python-original' },
+      { name: 'JWT' },
+    ],
+  },
+  {
+    group: 'Bases de datos y nube',
+    items: [
+      { name: 'MongoDB', icon: 'mongodb/mongodb-original' },
+      { name: 'MySQL', icon: 'mysql/mysql-original' },
+      { name: 'Firebase', icon: 'firebase/firebase-original' },
+      { name: 'Vercel', icon: 'vercel/vercel-original' },
+      { name: 'Cloudinary' },
+    ],
+  },
+  {
+    group: 'Herramientas',
+    items: [
+      { name: 'Git', icon: 'git/git-original' },
+      { name: 'GitHub', icon: 'github/github-original' },
+      { name: 'VS Code', icon: 'vscode/vscode-original' },
+    ],
+  },
+]
+
+// Experiencia laboral (la más reciente primero).
+// ⚠️ Reemplaza estos ejemplos con tus trabajos reales.
+export const experience = [
+  {
+    role: 'Desarrollador Web Full Stack',
+    company: 'Tu empresa actual',
+    period: '2023 — Actualidad',
+    description:
+      'Desarrollo de aplicaciones web con Next.js y TypeScript, incluyendo un sistema de punto de venta.',
+    tech: ['Next.js', 'TypeScript', 'Node.js'],
+  },
+  {
+    role: 'Desarrollador Frontend',
+    company: 'Empresa anterior',
+    period: '2021 — 2023',
+    description:
+      'Creación de interfaces con React y Redux, autenticación con Firebase y consumo de APIs REST.',
+    tech: ['React', 'Redux', 'Firebase'],
+  },
+  {
+    role: 'Desarrollador Web',
+    company: 'Freelance',
+    period: '2020 — 2021',
+    description:
+      'Sistemas a medida con PHP, Laravel y MySQL, y landing pages para restaurantes y renta de autos.',
+    tech: ['PHP', 'Laravel', 'MySQL'],
+  },
+]
+
+// Proyectos destacados. Aquí puedes poner también proyectos PRIVADOS
+// o de otras personas en los que colaboraste (no salen solos de GitHub).
+export const featuredProjects: {
+  title: string
+  description: string
+  tech: string[]
+  repo?: string
+  demo?: string
+  image?: string
+  collab?: boolean // true = proyecto en el que colaboraste
+}[] = [
+  {
+    title: 'Next Sell — Punto de venta',
+    description:
+      'Sistema de punto de venta para registrar productos, ventas y reportes, desplegado en Vercel.',
+    tech: ['Next.js', 'TypeScript'],
+    repo: 'https://github.com/MarioCanul/next-sell',
+    demo: 'https://next-sells.vercel.app',
+  },
+  {
+    title: 'Vendy',
+    description: 'Proyecto colaborativo de ventas. Describe aquí tu aporte.',
+    tech: ['TypeScript'],
+    collab: true,
+  },
+  {
+    title: 'Automated Reels',
+    description: 'Programa en Python que automatiza la creación de reels para redes sociales.',
+    tech: ['Python'],
+    repo: 'https://github.com/MarioCanul/automatedReels',
+  },
+  {
+    title: 'Calendar App',
+    description:
+      'Agenda de citas en calendario con CRUD de notas, React + Redux y backend en Node con JWT.',
+    tech: ['React', 'Redux', 'Node.js', 'JWT'],
+    repo: 'https://github.com/MarioCanul/CalendarApp',
+  },
+  {
+    title: 'Journal App',
+    description: 'Aplicación de notas con subida de imágenes, Redux y Firebase.',
+    tech: ['React', 'Redux', 'Firebase'],
+    repo: 'https://github.com/MarioCanul/journalApp',
+  },
+  {
+    title: 'Phone Services',
+    description: 'Sistema de pago de servicios telefónicos.',
+    tech: ['PHP', 'MySQL'],
+    repo: 'https://github.com/MarioCanul/PhoneServicies',
+  },
+]
+
+// Repos de GitHub que NO quieres mostrar en la sección automática
+export const hiddenRepos = ['MarioCanul', 'allritmoTest', 'portafolio']
